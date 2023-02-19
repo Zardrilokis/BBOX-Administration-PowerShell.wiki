@@ -83,10 +83,12 @@ If remotely, enter your dyndns Bbox address, then the remote port
 Manage the issue :
 
 If the dyndns address to connect is not valid :
-![Image23](https://user-images.githubusercontent.com/65910666/219905088-bf021fc5-877d-41ef-9fdc-0b466eccdbdc.png)
+![Image24](https://user-images.githubusercontent.com/65910666/219906091-cf776a78-fc17-4998-8d09-4d17fd867f63.png)
+![Image25](https://user-images.githubusercontent.com/65910666/219906132-fdf54f5e-c7aa-4fa9-a5f9-19159165192c.png)
+
 
 If the remote port is not valid :
-
+![Image23](https://user-images.githubusercontent.com/65910666/219905088-bf021fc5-877d-41ef-9fdc-0b466eccdbdc.png)
 
 If an action is not yet devlopped :
 
